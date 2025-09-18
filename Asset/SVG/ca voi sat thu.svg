@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1012.8 892.08">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient-2);
+        filter: url(#drop-shadow-2);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3.68px;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        stroke: #4bc0ef;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-2, .cls-5 {
+        stroke: #fff;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-4);
+        filter: url(#drop-shadow-3);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient-3);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-1376.47" y1="-994.25" x2="-1275.28" y2="-994.25" gradientTransform="translate(2391.9 520.03) rotate(-29.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3569b3"/>
+      <stop offset=".22" stop-color="#366cb5"/>
+      <stop offset=".43" stop-color="#3b77bc"/>
+      <stop offset=".63" stop-color="#448ac9"/>
+      <stop offset=".82" stop-color="#50a4da"/>
+      <stop offset="1" stop-color="#5fc4f0"/>
+    </linearGradient>
+    <filter id="drop-shadow-1" filterUnits="userSpaceOnUse">
+      <feOffset dx="14.74" dy="14.74"/>
+      <feGaussianBlur result="blur" stdDeviation="14.74"/>
+      <feFlood flood-color="#163259" flood-opacity=".75"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-2" x1="546.54" y1="720.22" x2="427.17" y2="33.85" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3569b3"/>
+      <stop offset=".2" stop-color="#3a74ba"/>
+      <stop offset=".55" stop-color="#4894cf"/>
+      <stop offset="1" stop-color="#5fc4f0"/>
+    </linearGradient>
+    <filter id="drop-shadow-2" filterUnits="userSpaceOnUse">
+      <feOffset dx="14.74" dy="14.74"/>
+      <feGaussianBlur result="blur-2" stdDeviation="14.74"/>
+      <feFlood flood-color="#163259" flood-opacity=".75"/>
+      <feComposite in2="blur-2" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-3" x1="-1430.44" y1="-1130.13" x2="-1396.77" y2="-940.7" gradientTransform="translate(2391.9 520.03) rotate(-29.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#b3e3f4"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="-1401.35" y1="-1027.91" x2="-1328.4" y2="-947.95" gradientTransform="translate(2391.9 520.03) rotate(-29.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fc4f0"/>
+      <stop offset=".45" stop-color="#4894cf"/>
+      <stop offset=".8" stop-color="#3a74ba"/>
+      <stop offset="1" stop-color="#3569b3"/>
+    </linearGradient>
+    <filter id="drop-shadow-3" filterUnits="userSpaceOnUse">
+      <feOffset dx="14.74" dy="14.74"/>
+      <feGaussianBlur result="blur-3" stdDeviation="14.74"/>
+      <feFlood flood-color="#163259" flood-opacity=".75"/>
+      <feComposite in2="blur-3" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-5" x1="-1232.01" y1="-1196.44" x2="-1237.62" y2="-1134.72" xlink:href="#linear-gradient-3"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-3" d="m717.73,180.7s-45.05,46.79-19.83,117.92c25.22,71.13,41.16,84.19,79.71,104.56,38.56,20.37,39.09-23.62,34.09-49.23-5-25.61-5.88-73.04-44.53-120.54-38.65-47.5-49.44-52.71-49.44-52.71Z"/>
+      <path class="cls-1" d="m877.78,37.05c-27.38-5.77-44.15-11.49-90.97,7.19-37.59,15-97.9,28.44-243.23,121.11-6.96,4.44-15.34,6.19-23.47,4.75-31.45-5.6-65.5-28.75-112-65.57-46.02-36.44-71.61-54.71-82.25-62.03-3.33-2.29-7.81-1.5-10.23,1.73-1.96,2.61-2.05,6.22-.12,8.86,18.86,25.74,67.96,120.79,89.46,161.76,2.75,5.24,4.87,10.14,6.49,14.72,4.31,12.2.09,25.78-10.28,33.52-191.85,143.22-231.56,271.16-248.7,332.01-7.48,26.48-13.61,45.68-18.36,59.42-8.98,6.2-21.31,13.69-37.98,21.82-39.73,19.38-53.35,34.91-64.51,66.83-.57,1.62,1.23,3.12,2.68,2.19,4.78-3.07,12.93-6.63,22.72-4.16,15.8,3.98,40.41,7.55,59.29-4.52,0,0-8.27,12.17,10.77,35.44,16.79,20.52,31.29,35.88,36.68,56.08.86,3.21,5.02,4.03,6.85,1.26,12.42-18.79,40.73-72.75,11.5-140.42,82.28-110.72,144.52-153.55,218.56-192.05,3.73-1.91,7.39-3.77,11.06-5.46,72.8-34.66,131.44-31.08,288.42-130.38,157.35-99.59,249.78-256.23,251.64-293.01.1-1.77,0-3.25-.31-4.44-7.11-26.15-46.35-20.76-73.7-26.63Zm-38,46.09c-4.5,1.95-10.19-1.18-10.19-1.18,0,0,1.6-6.3,6.1-8.25,4.5-1.95,10.19,1.18,10.19,1.18,0,0-1.6,6.3-6.1,8.25Z"/>
+      <path class="cls-5" d="m827.98,96.66c38.93-17.25,81.35-24.87,123.81-28.54-1.87,36.78-94.29,193.42-251.64,293.01-156.98,99.29-215.61,95.72-288.42,130.38,1.22-3.48,1.25-6.49-.2-8.93-9.26-15.27-38.87,8.63-48.26,13.69-17,9.24-42.22,12.67-52.28-3.87-6.19-10.11-3.31-23.39,1.85-34.06,17.67-36.66,58.59-57.65,98.95-62.31,29.29-3.44,58.77.42,87.55,5.95,12.7,2.49,23.97,6.14,36.67,4.1,12.32-1.91,24.84-3.94,36.84-7.58,50-14.94,93.81-51.29,115.57-98.93,16.62-36.44,21-77.79,39.21-113.49,20.84-40.7,58.57-70.94,100.35-89.42Z"/>
+      <path class="cls-4" d="m766.56,212.98s-64.33,8.99-88.41,80.51c-24.08,71.52-19.61,91.64-1.86,131.47,17.75,39.83,45.33,5.56,57.21-17.68,11.88-23.23,40.47-61.09,39.4-122.31-1.07-61.22-6.34-71.99-6.34-71.99Z"/>
+      <path class="cls-2" d="m813.55,74.41c5.73,12.46-20.19,36.6-57.88,53.93-37.69,17.33-72.89,21.28-78.62,8.82-5.73-12.46,20.19-36.6,57.88-53.93,37.69-17.33,72.89-21.28,78.62-8.82Z"/>
+    </g>
+  </g>
+</svg>

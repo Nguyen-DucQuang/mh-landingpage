@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693.07 658.42">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff572;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: 0px;
+      }
+
+      .cls-3 {
+        letter-spacing: 0em;
+      }
+
+      .cls-4 {
+        font-size: 32.07px;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #231f20;
+        font-family: MyriadPro-Bold, 'Myriad Pro';
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        fill: #5fc4f0;
+      }
+
+      .cls-5 {
+        font-size: 35.43px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <path class="cls-1" d="m329.21,329.21h329.21c0,180.6-148.61,329.21-329.21,329.21S0,509.81,0,329.21,148.61,0,329.21,0c86.73,0,170.04,34.27,231.66,95.3l-231.66,233.91Z"/>
+      <path class="cls-2" d="m363.86,312.41l231.66-233.91c30.91,30.61,55.44,67.04,72.19,107.19,16.74,40.15,25.36,83.22,25.36,126.72h-329.21Z"/>
+      <text class="cls-5" transform="translate(35.39 298.17) scale(1.08 1)"><tspan x="0" y="0">Nguồn từ đ</tspan><tspan class="cls-3" x="176.14" y="0">ấ</tspan><tspan x="194.57" y="0">t liền </tspan><tspan x="0" y="42.52">chiếm đến 80%</tspan></text>
+      <text class="cls-4" transform="translate(453.88 254.44) scale(1.08 1)"><tspan x="0" y="0">Nguồn từ biển </tspan><tspan x="0" y="38.49">chiếm 20%</tspan></text>
+    </g>
+  </g>
+</svg>
